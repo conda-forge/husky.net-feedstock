@@ -1,5 +1,5 @@
 context:
-  version: "0.9.1"
+  version: "0.9.2"
 
 package:
   name: husky.net
@@ -9,7 +9,7 @@ source:
   - git: https://github.com/alirezanet/husky.net
     tag: v${{ version }}
   - url: https://github.com/alirezanet/Husky.Net/archive/refs/tags/v${{ version }}.tar.gz
-    sha256: 65830c55b2942bb8221ff46fa7cc141fe36531b7530cb1bdd12a3f8cf5c9d970
+    sha256: ecd88d81369cce63733b5459fd6cc8eca86d4256633b90ce014ac96e62eea6e6
     target_directory: archive
 
 build:
